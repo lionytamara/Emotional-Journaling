@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ruang Hati</title>
+<link rel="stylesheet" href="css/styles.css" />
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+<header>🌙 Ruang Hati <button onclick="logout()">Logout</button></header>
+<div class="container">
+<textarea id="text"></textarea>
+<select id="mood">
+<option value="sad">Sedih</option>
+<option value="happy">Bahagia</option>
+<option value="angry">Marah</option>
+<option value="calm">Tenang</option>
+</select>
+<button onclick="createEntry()">Simpan</button>
+<div id="timeline"></div>
+</div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Emotional Journaling</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- FIX CASE SENSITIVE PATH -->
+  <link rel="stylesheet" href="/style/styles.css">
+</head>
+
+<body>
+
+<div class="login-wrapper">
+  <form id="loginForm" class="login-card">
+
+    <h2>Emotional Journaling</h2>
+
+    <!-- EMAIL -->
+    <div class="field">
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required />
+    </div>
+
+    <!-- PASSWORD -->
+    <div class="field password-field">
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" required />
+
+      <span id="togglePass" class="eye-icon">
+        <!-- OPEN -->
+        <svg id="eyeOpen" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+          <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8S1 12 1 12z"/>
+          <circle cx="12" cy="12" r="3"/>
+        </svg>
+
+        <!-- CLOSE -->
+        <svg id="eyeClose" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="display:none">
+          <path d="M17.94 17.94A10.94 10.94 0 0112 20C5 20 1 12 1 12a21.77 21.77 0 015.06-7.94"/>
+          <path d="M1 1l22 22"/>
+          <path d="M9.53 9.53A3 3 0 0012 15a3 3 0 002.47-.53"/>
+        </svg>
+      </span>
+    </div>
+
+    <div class="error" id="errorMsg"></div>
+
+    <button type="submit" class="btn">Sign in</button>
+
+  </form>
+</div>
+
+<!-- JS -->
+<script type="module" src="/js/auth.js"></script>
+
+</body>
+</html>

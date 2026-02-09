@@ -1,0 +1,193 @@
+/* ================= BASE ================= */
+*,
+*::before,
+*::after{
+  box-sizing:border-box;
+}
+
+body{
+  margin:0;
+  min-height:100vh;
+  font-family:'Poppins',sans-serif;
+  color:#2a2a2a;
+
+  background-image:url("../assets/images/background.webp");
+  background-size:cover;
+  background-position:center;
+}
+
+/* ================= OVERLAY ================= */
+.login-wrapper{
+  width:100%;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  background:
+    linear-gradient(rgba(20,20,20,.35),rgba(20,20,20,.45)),
+    radial-gradient(circle at center, rgba(255,255,255,.12), transparent 70%);
+}
+
+/* ================= CARD ================= */
+.login-card{
+  width:420px;
+  padding:42px 36px 38px;
+  border-radius:24px;
+
+  background:rgba(255,255,255,.78);
+  border:1px solid rgba(255,255,255,.45);
+
+  box-shadow:
+    0 30px 80px rgba(0,0,0,.35),
+    inset 0 1px rgba(255,255,255,.6);
+
+  overflow:hidden; /* FIX overflow radius */
+
+  animation:fadeIn .7s ease;
+}
+
+@keyframes fadeIn{
+  from{opacity:0; transform:translateY(25px)}
+  to{opacity:1; transform:translateY(0)}
+}
+
+/* ================= TITLES ================= */
+.title{
+  font-size:28px;
+  font-weight:600;
+  margin-bottom:4px;
+  text-align:center;
+}
+
+.subtitle{
+  text-align:center;
+  font-size:13px;
+  color:#777;
+  margin-bottom:30px;
+}
+
+/* ================= FIELD ================= */
+.field{
+  position:relative;
+  margin-bottom:24px;
+  width:100%;
+}
+
+/* ================= INPUT (FIXED) ================= */
+.field input{
+  display:block;
+  width:100%;
+  max-width:100%;
+  height:54px;
+
+  border-radius:14px;
+  border:1px solid #ddd;
+  background:rgba(255,255,255,.7);
+
+  padding:18px 44px 6px 14px; /* ruang icon kanan */
+  font-size:14px;
+
+  transition:.25s cubic-bezier(.4,0,.2,1);
+}
+
+.field input:focus{
+  outline:none;
+  border-color:#f4a259;
+  background:#fff;
+  box-shadow:0 0 0 4px rgba(244,162,89,.18);
+}
+
+/* ================= FLOAT LABEL ================= */
+.field label{
+  position:absolute;
+  left:14px;
+  top:17px;
+  font-size:14px;
+  color:#888;
+  pointer-events:none;
+  transition:.2s ease;
+}
+
+.field input:focus + label,
+.field input:not(:placeholder-shown) + label{
+  top:6px;
+  font-size:11px;
+  color:#f0953c;
+  font-weight:500;
+}
+
+/* ================= EYE ICON ================= */
+.eye-icon{
+  position:absolute;
+  right:14px;
+  top:50%;
+  transform:translateY(-50%);
+
+  width:22px;
+  height:22px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  cursor:pointer;
+  color:#9a9a9a;
+  transition:.2s;
+}
+
+.eye-icon:hover{
+  color:#f0953c;
+  transform:translateY(-50%) scale(1.1);
+}
+
+/* ================= BUTTON ================= */
+.btn{
+  width:100%;
+  height:54px;
+  border:none;
+  border-radius:16px;
+
+  background:linear-gradient(135deg,#f6a552,#ef8f2f);
+  color:white;
+  font-weight:600;
+  font-size:16px;
+
+  cursor:pointer;
+  margin-top:8px;
+  letter-spacing:.3px;
+
+  transition:.25s cubic-bezier(.4,0,.2,1);
+}
+
+.btn:hover{
+  transform:translateY(-3px);
+  box-shadow:0 14px 35px rgba(239,143,47,.5);
+}
+
+.btn:active{
+  transform:translateY(0);
+  box-shadow:0 6px 14px rgba(239,143,47,.4);
+}
+
+/* ================= ERROR ================= */
+.error{
+  min-height:18px;
+  color:#d64545;
+  font-size:12px;
+  margin-top:-10px;
+  margin-bottom:8px;
+  text-align:center;
+}
+
+/* ================= MOBILE ================= */
+@media(max-width:480px){
+  .login-card{
+    width:92%;
+    padding:32px 22px;
+    border-radius:20px;
+  }
+
+  .title{
+    font-size:24px;
+  }
+}
